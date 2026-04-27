@@ -1,0 +1,39 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Карта восстановленных земель</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Карта восстановленных земель</h1>
+        <p>
+          Данные подтягиваются из Google Sheets и обновляются автоматически каждый час.
+        </p>
+      </div>
+      <button id="refreshButton" type="button">Обновить сейчас</button>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>Статистика</h2>
+        <ul id="statsList">
+          <li>Записей: <strong id="totalCount">0</strong></li>
+          <li>Средний pH: <strong id="avgPh">-</strong></li>
+          <li>Средний гумус (%): <strong id="avgHumus">-</strong></li>
+          <li>Средняя площадь (га): <strong id="avgArea">-</strong></li>
+        </ul>
+        <p class="muted">Последнее обновление: <span id="lastUpdate">-</span></p>
+      </section>
+
+      <section id="map" aria-label="Интерактивная карта"></section>
+    </main>
+
+    <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU" type="text/javascript"></script>
+    <script src="./settings.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

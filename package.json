@@ -1,0 +1,9 @@
+{
+  "name": "land-restoration-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive Yandex map with Google Sheets data source",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
